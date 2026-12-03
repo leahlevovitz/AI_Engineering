@@ -38,5 +38,9 @@ python app.py
 
 > 🔗 See also **[WinCmd-Agent](https://github.com/leahlevovitz/WinCmd-Agent)**: the same idea running fully locally with Ollama.
 
+## 💡 What I learned
+- Each version fixed failures documented in the previous one. Without a fixed set of test requests, changing a prompt is guessing.
+- In v5 the safety check moved to the start of a fixed protocol, so the model decides whether to refuse before it starts writing a command.
+
 ---
 👩‍💻 Built by **Leah Levovitz** · [GitHub](https://github.com/leahlevovitz)
